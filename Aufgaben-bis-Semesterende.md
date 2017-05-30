@@ -1,14 +1,14 @@
 # Aufgaben DHAL
 
-* [ ] Umsetzen des Bots
+* [X] Umsetzen des Bots
      * Einbinden von Fabis code
      * Erkennen das ein Bild geschickt wurde
      * Rückgabe der Vorschlagsantworten
 
-* [ ] Vergleichswebseite (alte DHL-Page) vorbereiten 
+* [X] Vergleichswebseite (alte DHL-Page) vorbereiten 
 
 * [ ] Test vorbereiten 
-    * Erstellen der Unterlagen 
+    * Erstellen der Unterlagen  - OK 
     * Vorbereitung der Testumgebung
     * Testweise durchspielen 
  
