@@ -1,6 +1,5 @@
 # Aufgaben DHAL
 
-
 * [ ] Umsetzen des Bots
      * Einbinden von Fabis code
      * Erkennen das ein Bild geschickt wurde
@@ -13,7 +12,6 @@
     * Vorbereitung der Testumgebung
     * Testweise durchspielen 
  
-
 * [ ] Test durchführen
      * Einverständniserklärung
      * Fragebogen danach
